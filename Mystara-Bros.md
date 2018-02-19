@@ -2,8 +2,8 @@
 
 -Short Description (screenshot)
 
-# Developed by NoReadMe Studios
- * Marc Moreno "Leader" 
+## Developed by NoReadMe Studios
+ * Marc Moreno "**Leader**" 
    - Github : [marc094](github.com/marc094)
 
 * Norman Benet "Manager" 
@@ -18,7 +18,7 @@
 * Roger Sanchez "Artist" 
   - Github : [Roger Sanchez March ](github.com/RogerJimbo)
 
-* Pol Carrera "?" 
+* Pol Carrera "Artist" 
   - Github : [PolCarCat ](github.com/PolCarCat)
 
 * Albert Mas "?" 
