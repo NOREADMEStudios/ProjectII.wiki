@@ -20,10 +20,10 @@ _-Short Description (screenshot)_
 * Roger Sanchez "**Artist**" 
   - Github : [Roger Sanchez March ](https://github.com/RogerJimbo)
 
-* Pol Carrera "**Artist**" 
+* Pol Carrera "**Designer**" 
   - Github : [PolCarCat ](https://github.com/PolCarCat)
 
-* Albert Mas "**?**" 
+* Albert Mas "**Designer**" 
   - Github : [albertmas](https://github.com/albertmas)
 
 * Joel Cabaco "**QA**" 
