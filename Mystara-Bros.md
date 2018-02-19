@@ -4,7 +4,7 @@
 
 ## Developed by NoReadMe Studios
  * Marc Moreno "**Leader**" 
-   - Github : [marc094](github.com/marc094)
+   - Github : [marc094](https://github.com/marc094)
 
 * Norman Benet "Manager" 
   - Github : [Normanbg](github.com/Normanbg)
