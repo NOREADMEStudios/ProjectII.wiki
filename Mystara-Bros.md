@@ -2,7 +2,7 @@
 
 -Short Description (screenshot)
 
-## Developed by NoReadMe Studios
+# Developed by NoReadMe Studios
 * Marc Moreno "Leader" 
 * Github : [marc094](github.com/marc094)
 
