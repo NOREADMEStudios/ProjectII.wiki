@@ -1,7 +1,9 @@
-### Shadow over Mystara
+_### Shadow over Mystara_
 
--Short Description (screenshot)
+_-Short Description (screenshot)_
 
+
+***
 ## Developed by NoReadMe Studios
  * Marc Moreno "**Leader**" 
    - Github : [marc094](https://github.com/marc094)
@@ -27,6 +29,8 @@
 * Joel Cabaco "QA" 
   - Github : 
 
-- And the index of sections.
-- License.
+***
+
+_- And the index of sections._
+_- License._
 
