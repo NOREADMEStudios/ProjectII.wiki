@@ -6,8 +6,26 @@
  * Marc Moreno "Leader" 
    - Github : [marc094](github.com/marc094)
 
-* Marc Moreno "Leader" 
-* Github : [marc094](github.com/marc094)
+* Norman Benet "Manager" 
+  - Github : [Normanbg](github.com/Normanbg)
+
+* Carles Margelí "Coder" 
+  - Github : [Margeli](github.com/Margeli)
+
+* Nina Lopez "Artist" 
+  - Github : [ninalb13](github.com/ninalb13)
+
+* Roger Sanchez "Artist" 
+  - Github : [Roger Sanchez March ](github.com/RogerJimbo)
+
+* Pol Carrera "?" 
+  - Github : [PolCarCat ](github.com/PolCarCat)
+
+* Albert Mas "?" 
+  - Github : [albertmas](github.com/albertmas)
+
+* Joel Cabaco "QA" 
+  - Github : 
 
 - And the index of sections.
 - License.
