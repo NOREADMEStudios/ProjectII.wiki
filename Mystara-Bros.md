@@ -7,22 +7,22 @@
    - Github : [marc094](https://github.com/marc094)
 
 * Norman Benet "Manager" 
-  - Github : [Normanbg](github.com/Normanbg)
+  - Github : [Normanbg](https://github.com/Normanbg)
 
 * Carles Margelí "Coder" 
-  - Github : [Margeli](github.com/Margeli)
+  - Github : [Margeli](https://github.com/Margeli)
 
 * Nina Lopez "Artist" 
-  - Github : [ninalb13](github.com/ninalb13)
+  - Github : [ninalb13](https://github.com/ninalb13)
 
 * Roger Sanchez "Artist" 
-  - Github : [Roger Sanchez March ](github.com/RogerJimbo)
+  - Github : [Roger Sanchez March ](https://github.com/RogerJimbo)
 
 * Pol Carrera "Artist" 
-  - Github : [PolCarCat ](github.com/PolCarCat)
+  - Github : [PolCarCat ](https://github.com/PolCarCat)
 
 * Albert Mas "?" 
-  - Github : [albertmas](github.com/albertmas)
+  - Github : [albertmas](https://github.com/albertmas)
 
 * Joel Cabaco "QA" 
   - Github : 
