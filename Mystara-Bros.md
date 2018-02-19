@@ -2,7 +2,8 @@
 
 -Short Description (screenshot)
 
--The students involved (names and github accounts) and their responsibilities.
+## Developers
+* Marc Moreno "Leader" [marc094](github.com/marc094)
 
 - And the index of sections.
 - License.
