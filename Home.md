@@ -5,28 +5,28 @@ _-Short Description (screenshot)_
 
 ***
 ## Developed by NoReadMe Studios
- * Marc Moreno "**Leader**" 
+ * Marc Moreno **Leader**
    - Github : [marc094](https://github.com/marc094)
 
-* Norman Benet "Manager" 
+* Norman Benet "**Manager**" 
   - Github : [Normanbg](https://github.com/Normanbg)
 
-* Carles Margelí "Coder" 
+* Carles Margelí "**Coder**" 
   - Github : [Margeli](https://github.com/Margeli)
 
-* Nina Lopez "Artist" 
+* Nina Lopez "**Artist**" 
   - Github : [ninalb13](https://github.com/ninalb13)
 
-* Roger Sanchez "Artist" 
+* Roger Sanchez "**Artist**" 
   - Github : [Roger Sanchez March ](https://github.com/RogerJimbo)
 
-* Pol Carrera "Artist" 
+* Pol Carrera "**Artist**" 
   - Github : [PolCarCat ](https://github.com/PolCarCat)
 
-* Albert Mas "?" 
+* Albert Mas "**?**" 
   - Github : [albertmas](https://github.com/albertmas)
 
-* Joel Cabaco "QA" 
+* Joel Cabaco "**QA**" 
   - Github : 
 
 ***
