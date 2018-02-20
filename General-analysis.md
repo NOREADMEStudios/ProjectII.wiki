@@ -6,7 +6,6 @@
 Shadow over Mystara is an arcade action-role playing video game and is set in the Dungeons & Dragons campaign setting of Mystara. It was well reviewed due to the great animations that had for its time, and the variety of playable characters and different endings and secrets in the game. It was a successful game in his genre compared with other titles as Dark Sun Online: Crimson Sands or DeathKeep. Still, it was not well positioned in the market compared with other fighting games in that time like X-Men vs. Street Fighter or Street Fighter Zero 2.
 
 ## Technical profile
-
 ### Hardware: 
 * The game ran on the CP System II system board:
 * CPU: Capcom DL-1525 (Motorola 68000) @ 11.3 MHz & Kabuki DL-030P or Zilog Z80 @ 8 MHz
@@ -16,13 +15,11 @@ Shadow over Mystara is an arcade action-role playing video game and is set in th
 * I/O Controller: DL-1123
 
 ### Display:
-
 * Active resolution: 384×224 pixels
 * Overscan resolution: 512×262 (262 scanlines)
 * Sprites: 900 on screen
 
 ### Colors:
-
 * Depth: 32-bit (RGBA)
 * Palette: 16.777.216 colors (24-bit)
 * Alpha transparency: 256 levels (8-bit)
