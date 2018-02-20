@@ -9,27 +9,29 @@ Shadow over Mystara is an arcade action-role playing video game and is set in th
 ## Technical profile
 
 ### Hardware: 
-The game ran on the CP System II system board:
-CPU: Capcom DL-1525 (Motorola 68000) @ 11.3 MHz & Kabuki DL-030P or Zilog Z80 @ 8 MHz
-GPU: CPS-A & CPS-B Graphics Processors @ 16 MHz
-Sound chip: DL-1425 Q1 QSound DSP16A Processor @ 4 MHz
-DRAM Refresh Controller: DL-2227
-I/O Controller: DL-1123
+* The game ran on the CP System II system board:
+* CPU: Capcom DL-1525 (Motorola 68000) @ 11.3 MHz & Kabuki DL-030P or Zilog Z80 @ 8 MHz
+* GPU: CPS-A & CPS-B Graphics Processors @ 16 MHz
+* Sound chip: DL-1425 Q1 QSound DSP16A Processor @ 4 MHz
+* DRAM Refresh Controller: DL-2227
+* I/O Controller: DL-1123
 
 ### Display:
 
-Active resolution: 384×224 pixels
-Overscan resolution: 512×262 (262 scanlines)
-Sprites: 900 on screen
-Colors:
-Depth: 32-bit (RGBA)
-Palette: 16.777.216 colors (24-bit)
-Alpha transparency: 256 levels (8-bit)
-Colors on screen: 4096 (12-bit)
-Colors per tile: 16 (4-bit)
-RAM: 1328 KB (1 MB FPM DRAM, 304 KB SRAM)
-A-Board: 1 MB FPM DRAM, 280 KB SRAM (256 KB video, 16 KB I/O, 8 KB sound)
-B-Board: 16 KB SRAM (2 × 8 KB)
-Communication Board: 8 KB SRAM
-Maximum ROM capacity: 322 Mbit (40.25 MB)
+* Active resolution: 384×224 pixels
+* Overscan resolution: 512×262 (262 scanlines)
+* Sprites: 900 on screen
+
+### Colors:
+
+* Depth: 32-bit (RGBA)
+* Palette: 16.777.216 colors (24-bit)
+* Alpha transparency: 256 levels (8-bit)
+* Colors on screen: 4096 (12-bit)
+* Colors per tile: 16 (4-bit)
+* RAM: 1328 KB (1 MB FPM DRAM, 304 KB SRAM)
+* A-Board: 1 MB FPM DRAM, 280 KB SRAM (256 KB video, 16 KB I/O, 8 KB sound)
+* B-Board: 16 KB SRAM (2 × 8 KB)
+* Communication Board: 8 KB SRAM
+* Maximum ROM capacity: 322 Mbit (40.25 MB)
 
