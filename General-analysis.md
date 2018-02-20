@@ -3,7 +3,6 @@
 <img src="https://drive.google.com/open?id=1MphyUUT6hEB0Fa-vt3xMcQ2jSaIAzu8H" width="200">
 
 ## Description & Market positioning
-
 Shadow over Mystara is an arcade action-role playing video game and is set in the Dungeons & Dragons campaign setting of Mystara. It was well reviewed due to the great animations that had for its time, and the variety of playable characters and different endings and secrets in the game. It was a successful game in his genre compared with other titles as Dark Sun Online: Crimson Sands or DeathKeep. Still, it was not well positioned in the market compared with other fighting games in that time like X-Men vs. Street Fighter or Street Fighter Zero 2.
 
 ## Technical profile
