@@ -2,5 +2,34 @@
 
 <img src="https://drive.google.com/open?id=1MphyUUT6hEB0Fa-vt3xMcQ2jSaIAzu8H" width="200">
 
-Is a 2D arcade game developed by Capcom. It is the second of Capcom's two arcade games based on the popular Dungeons & Dragons franchise. The game is set in the Dungeons & Dragons campaign setting of Mystara. It was one of the last 2D arcade side-scrollers created by Capcom. Both this and the first game (Dungeons & Dragons: Tower of Doom) were later released as the Dungeons & Dragons Collection for the Sega Saturn, PlayStation 3, Xbox 360, Wii U and PC. 
+## Description & Market positioning
+
+Shadow over Mystara is an arcade action-role playing video game and is set in the Dungeons & Dragons campaign setting of Mystara. It was well reviewed due to the great animations that had for its time, and the variety of playable characters and different endings and secrets in the game. It was a successful game in his genre compared with other titles as Dark Sun Online: Crimson Sands or DeathKeep. Still, it was not well positioned in the market compared with other fighting games in that time like X-Men vs. Street Fighter or Street Fighter Zero 2.
+
+## Technical profile
+
+### Hardware: 
+The game ran on the CP System II system board:
+CPU: Capcom DL-1525 (Motorola 68000) @ 11.3 MHz & Kabuki DL-030P or Zilog Z80 @ 8 MHz
+GPU: CPS-A & CPS-B Graphics Processors @ 16 MHz
+Sound chip: DL-1425 Q1 QSound DSP16A Processor @ 4 MHz
+DRAM Refresh Controller: DL-2227
+I/O Controller: DL-1123
+
+### Display:
+
+Active resolution: 384×224 pixels
+Overscan resolution: 512×262 (262 scanlines)
+Sprites: 900 on screen
+Colors:
+Depth: 32-bit (RGBA)
+Palette: 16.777.216 colors (24-bit)
+Alpha transparency: 256 levels (8-bit)
+Colors on screen: 4096 (12-bit)
+Colors per tile: 16 (4-bit)
+RAM: 1328 KB (1 MB FPM DRAM, 304 KB SRAM)
+A-Board: 1 MB FPM DRAM, 280 KB SRAM (256 KB video, 16 KB I/O, 8 KB sound)
+B-Board: 16 KB SRAM (2 × 8 KB)
+Communication Board: 8 KB SRAM
+Maximum ROM capacity: 322 Mbit (40.25 MB)
 
