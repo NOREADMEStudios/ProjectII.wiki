@@ -1,5 +1,3 @@
-# Dungeons & Dragons: Shadow over Mystara
-
 <img src="https://i.imgur.com/rL0b3DM.png" charset="utf-8"/>
 
 ## Description & Market positioning
