@@ -1,6 +1,6 @@
 # Dungeons & Dragons: Shadow over Mystara
 
-<img src="//s.imgur.com/min/embed.js" charset="utf-8"/>
+<img src="https://i.imgur.com/PARh43I.png" charset="utf-8"/>
 
 ## Description & Market positioning
 Shadow over Mystara is an arcade action-role playing video game and is set in the Dungeons & Dragons campaign setting of Mystara. It was well reviewed due to the great animations that had for its time, and the variety of playable characters and different endings and secrets in the game. 
