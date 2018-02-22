@@ -23,11 +23,12 @@ _-Short Description (screenshot)_
 * Pol Carrera "**Designer**" 
   - Github : [PolCarCat ](https://github.com/PolCarCat)
 
-* Albert Mas "**Designer**" 
+* Albert Mas "**Designer**"/"**QA**"
   - Github : [albertmas](https://github.com/albertmas)
 
-* Joel Cabaco "**QA**" 
-  - Github : 
+* Joel Cabaco "**Designer**"/"**QA**"
+  - Github : [Dynamic](https://github.com/dynamiczero99)
+
 
 ***
 
