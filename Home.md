@@ -32,6 +32,6 @@ This arcade game developed and realeased by Capcom in 1996. Combinines the side-
 
 * QA: [Joel Cabaco](https://github.com/dynamiczero99)
 
-| [General Analysis](https://github.com/NOREADMEStudios/ProjectII/wiki/General-analysis "General Analysis")        | [Audio Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible "Audio Bible")           | [Art Bible](https://www.google.com "Art Bible")  |
+| [General Analysis](https://github.com/NOREADMEStudios/ProjectII/wiki/General-analysis "General Analysis")        | [Audio Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible "Audio Bible")           | [Art Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Art-Bible "Art Bible")  |
 --- | --- | ---
 
