@@ -32,8 +32,11 @@ _### Shadow over Mystara_
 ***
 
 [Audio Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible "Audio Bible")
+
 [Art Bible](https://www.google.com "Art Bible")
+
 [Audio Bible](https://www.google.com "Audio Bible")
+
 [Audio Bible](https://www.google.com "Audio Bible")
 
 
