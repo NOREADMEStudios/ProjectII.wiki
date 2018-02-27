@@ -1,4 +1,6 @@
-_### Shadow over Mystara_
+![logo](https://scontent-mad1-1.cdninstagram.com/vp/c73bc3af9cf60cefc474b56a068ec779/5B282F4A/t51.2885-15/e35/27579950_371779163295180_5493950688473907200_n.jpg)
+
+## Shadow over Mystara_
 
 ![screenshot](https://i.imgur.com/ICuIzEM.jpg)
 
@@ -14,9 +16,7 @@ _### Shadow over Mystara_
 
 ## The team
 
-![team](https://scontent-mad1-1.cdninstagram.com/vp/4f97e0622960ecc01df915cec2e84a9c/5B334973/t51.2885-19/s150x150/27880889_2308530605839851_7551425226542678016_n.jpg)
-
-![team2](https://scontent-mad1-1.cdninstagram.com/vp/d57774ef3131c394d6f29cd2ac4bcd18/5B482588/t51.2885-15/e35/27879824_371170430016111_8486297941680586752_n.jpg)
+ <img src="https://scontent-mad1-1.cdninstagram.com/vp/bdc8170e174f3a77c54d8febded9b651/5B32CEBD/t51.2885-15/e35/27577294_1444138779030592_6771077815442866176_n.jpg" width="420" width="420">
 
  * Marc Moreno "**Leader**"
    - Github : [marc094](https://github.com/marc094)   ![marc]
@@ -43,15 +43,11 @@ _### Shadow over Mystara_
   - Github : [Dynamic](https://github.com/dynamiczero99) ![joel]
 
 
-***
+[General Analysis](https://github.com/NOREADMEStudios/ProjectII/wiki/General-analysis "General Analysis")
 
 [Audio Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible "Audio Bible")
 
 [Art Bible](https://www.google.com "Art Bible")
-
-[Audio Bible](https://www.google.com "Audio Bible")
-
-[Audio Bible](https://www.google.com "Audio Bible")
 
 
 _- License._
