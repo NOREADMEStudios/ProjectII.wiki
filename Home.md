@@ -14,7 +14,7 @@ _### Shadow over Mystara_
 
 ## The team
 
-![https://scontent-mad1-1.cdninstagram.com/vp/4f97e0622960ecc01df915cec2e84a9c/5B334973/t51.2885-19/s150x150/27880889_2308530605839851_7551425226542678016_n.jpg]
+![team](https://scontent-mad1-1.cdninstagram.com/vp/4f97e0622960ecc01df915cec2e84a9c/5B334973/t51.2885-19/s150x150/27880889_2308530605839851_7551425226542678016_n.jpg)
 
  * Marc Moreno "**Leader**"
    - Github : [marc094](https://github.com/marc094)   ![marc]
