@@ -1,9 +1,8 @@
 _### Shadow over Mystara_
 
-_-Short Description (screenshot)_
+![screenshot](https://i.imgur.com/ICuIzEM.jpg)
 
 
-***
 ## Developed by NoReadMe Studios
  * Marc Moreno "**Leader**"
    - Github : [marc094](https://github.com/marc094)
@@ -32,6 +31,11 @@ _-Short Description (screenshot)_
 
 ***
 
-_- And the index of sections._
+[Audio Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible "Audio Bible")
+[Art Bible](https://www.google.com "Art Bible")
+[Audio Bible](https://www.google.com "Audio Bible")
+[Audio Bible](https://www.google.com "Audio Bible")
+
+
 _- License._
 
