@@ -2,31 +2,43 @@ _### Shadow over Mystara_
 
 ![screenshot](https://i.imgur.com/ICuIzEM.jpg)
 
+[marc]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Marc Moreno"
+[roger]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Roger Sanchez"
+[joel]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Joel Cabaco"
+[carles]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Carles Margelí"
+[nina]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Nina Lopez"
+[albert]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Albert Mas"
+[norman]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Norman Benet"
+[pol]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Pol Carrera"
 
-## Developed by NoReadMe Studios
+
+## The team
+
+![https://scontent-mad1-1.cdninstagram.com/vp/4f97e0622960ecc01df915cec2e84a9c/5B334973/t51.2885-19/s150x150/27880889_2308530605839851_7551425226542678016_n.jpg]
+
  * Marc Moreno "**Leader**"
-   - Github : [marc094](https://github.com/marc094)
+   - Github : [marc094](https://github.com/marc094)   ![marc]
 
 * Norman Benet "**Manager**" 
-  - Github : [Normanbg](https://github.com/Normanbg)
+  - Github : [Normanbg](https://github.com/Normanbg)  ![norman]
 
 * Carles Margelí "**Coder**" 
-  - Github : [Margeli](https://github.com/Margeli)
+  - Github : [Margeli](https://github.com/Margeli)  ![carles]
 
 * Nina Lopez "**Artist**" 
-  - Github : [ninalb13](https://github.com/ninalb13)
+  - Github : [ninalb13](https://github.com/ninalb13) ![nina]
 
 * Roger Sanchez "**Artist**" 
-  - Github : [Roger Sanchez March ](https://github.com/RogerJimbo)
+  - Github : [Roger Sanchez March ](https://github.com/RogerJimbo) ![roger]
 
 * Pol Carrera "**Designer**" 
-  - Github : [PolCarCat ](https://github.com/PolCarCat)
+  - Github : [PolCarCat ](https://github.com/PolCarCat) ![pol]
 
 * Albert Mas "**Designer**"/"**QA**"
-  - Github : [albertmas](https://github.com/albertmas)
+  - Github : [albertmas](https://github.com/albertmas)  ![albert]
 
 * Joel Cabaco "**Designer**"/"**QA**"
-  - Github : [Dynamic](https://github.com/dynamiczero99)
+  - Github : [Dynamic](https://github.com/dynamiczero99) ![joel]
 
 
 ***
