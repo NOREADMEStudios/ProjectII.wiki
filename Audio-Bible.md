@@ -96,5 +96,5 @@ Stage 10
 The effetcs in the game include hit sounds, swords, explosions, movement sounds, screams of various creatures, dialogues, shootings, laughs, sounds of doors opening, splashes and others. 
 
 
-| [General Analysis](https://github.com/NOREADMEStudios/ProjectII/wiki/General-analysis "General Analysis")        | [Home](https://github.com/NOREADMEStudios/ProjectII/wiki "Home")           | [Art Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Art-Bible "Art Bible")  |
+| [General Analysis](https://github.com/NOREADMEStudios/ProjectII/wiki/General-analysis "General Analysis")        | [Home](https://github.com/NOREADMEStudios/ProjectII/wiki "Home")           | [Art Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Art-Bible "Art Bible")  |[UI](https://github.com/NOREADMEStudios/ProjectII/wiki/User-Interface "User Interface")
 --- | --- | ---
