@@ -1,1 +1,9 @@
 ## User Interface
+
+To improve the experience when playing the game, we decided to create a new user interface. To do this we are using the knowledge adquiered in the subject Interface Interaction Design. 
+
+The UI used in Shadows Over Mystara, is very ugly to the eye and also has some problems in the interactive point of view. To begin, the interface used in the gameplay, is placed for 4 players on top and bottom of the screen which is fine, but is not placed properly. Each character image is aligned to the left and does not create a sense of ownership to each player in the first sight. The image of the heroes should be spoted on each corner and easier to distinguish.
+
+To acomplish that we will use a different color asigned to each player and hero. Also we will place each image to a corner so that each player knows who he is. If there are only tow users playing, we might place each hero on one side of the screen. 
+
+Talking about color, the contrast used in the life bar between green and red is very ugly. To improve the general vision of the UI, we are changing the red into a semi-transparent gray.
