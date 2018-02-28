@@ -35,6 +35,6 @@ It was a successful game in his genre compared with other titles as Dark Sun Onl
 The game was developed by Capcom on June 22, 1996. Is the second of Capcom's two arcade games based on the popular Dungeons & Dragons franchise. It was one of the last 2D arcade side-scrollers created by Capcom. Both this and the first game (Dungeons & Dragons: Tower of Doom) were later released as the Dungeons & Dragons Collection for the Sega Saturn (March 4, 1999), later on was released as Dungeons & Dragons Chronicles of Mystara for the PlayStation 3, Xbox 360, Wii U and PC (all on August 22, 2013). The original hardware, as said before, was the CP-System II.
 
 | [Home](https://github.com/NOREADMEStudios/ProjectII/wiki "Home")                | [Audio Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible "Audio Bible")           | [Art Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Art-Bible "Art Bible")  |[UI](https://github.com/NOREADMEStudios/ProjectII/wiki/User-Interface "User Interface")
---- | --- | ---
+| --- | --- | --- | --- |
 
 
