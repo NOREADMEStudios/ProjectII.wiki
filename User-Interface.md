@@ -18,3 +18,6 @@ The resulting UI has to be simple and easy, not take many space on the screen an
 
 This is a screenshot to see the UI in the orginal game. 
  
+
+| [Home](https://github.com/NOREADMEStudios/ProjectII/wiki "Home")                | [Audio Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible "Audio Bible")           | [Art Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Art-Bible "Art Bible")  |[UI](https://github.com/NOREADMEStudios/ProjectII/wiki/User-Interface "User Interface")
+| --- | --- | --- | --- |
