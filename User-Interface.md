@@ -12,4 +12,9 @@ We are also changing the typography of the game. The idea is to use the same typ
 
 We delete the amount of volume that the UI takes on screen by using transparent background and removing useless stuff like some decortaive elements. 
 
-The resulting UI has to be simple and easy, not take many space on the screen and keep on tune with the game. 
+The resulting UI has to be simple and easy, not take many space on the screen and keep on tune with the game.
+
+![img](https://i.imgur.com/7kci9bC.jpg)
+
+This is a screenshot to see the UI in the orginal game. 
+ 
