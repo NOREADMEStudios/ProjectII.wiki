@@ -6,4 +6,10 @@ The UI used in Shadows Over Mystara, is very ugly to the eye and also has some p
 
 To acomplish that we will use a different color asigned to each player and hero. Also we will place each image to a corner so that each player knows who he is. If there are only tow users playing, we might place each hero on one side of the screen. 
 
-Talking about color, the contrast used in the life bar between green and red is very ugly. To improve the general vision of the UI, we are changing the red into a semi-transparent gray.
+Talking about color, the contrast used in the life bar between green and red is very ugly. To improve the general vision of the UI, we are changing the red into a semi-transparent gray creating a better look and generating the same effect when a character looses life. 
+
+We are also changing the typography of the game. The idea is to use the same type for all the different things written on the screen. To differenciate for instance the number of experience to the "XP" we are simply using a diferent color. 
+
+We delete the amount of volume that the UI takes on screen by using transparent background and removing useless stuff like some decortaive elements. 
+
+The resulting UI has to be simple and easy, not take many space on the screen and keep on tune with the game. 
