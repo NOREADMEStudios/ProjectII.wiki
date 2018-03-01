@@ -64,34 +64,34 @@ When the game begings sounds track 6 “Departure”.
 
 Listed bellow the songs used in each level:
 
-Stage 1
+**Stage 1**
 “Prologue” and “Departure”.
 
-Stage 2
+**Stage 2**
 “Book of Adventure” and “Fight in the Village of Trintan”.
 
-Stage 3
+**Stage 3**
 “Go Down River Vesuvia”, “Surprise Attack”, “Sprite Theme” and “In a most dangerous situation” are used in stage 3 when pickin the option of the River Vesuvia and “The heavy tank, Jaggernaut” in the homonymous option.
 
-Stage 4
+**Stage 4**
 “Fight Against Shadow Elf”, “An Inverterete Enemy”, Tel’Arin”, “Chain of the Destiny,Tel’Eron”,”Tranquility”.
 
-Stage 5
+**Stage 5**
 “What sleeps in the Abyss” and “Wooden Bridges”.
 
-Stage 6
+**Stage 6**
 “Prison of Difficulties” and “True Aspect of a Nightmare”.
 
-Stage 7
+**Stage 7**
 “To the Dark Lord” 
 
-Stage 8
+**Stage 8**
 “Forest Maze”, “Forest of Illusion”, “Paschal”.
 
-Stage 9
+**Stage 9**
 “The lost World” used in the three posible options for this stage. 
 
-Stage 10
+**Stage 10**
 “Palladium of the Wing”, “Fight in a Spiral”, “Fatal Fight” and “Epilogue”.
 
 
