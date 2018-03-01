@@ -16,8 +16,16 @@ The resulting UI has to be simple and easy, not take many space on the screen an
 
 ![img](https://i.imgur.com/7kci9bC.jpg)
 
-This is a screenshot to see the UI in the orginal game. 
- 
+This is a screenshot to see the UI in the orginal game.
+
+The image bellow shows a message panel that appears every now and then to give an advice r info to the player. This will not be removed as it works correctly and fits the game style. 
+
+![img](https://i.imgur.com/H9qGuYE.jpg)
+
+This image bellow shows the bottom bar, in which there are those logos which must be changed. The black backgrounds in each logos disturb the general view of the bar. Also in the bottom right side there is as space not used that is filled with a Dungeons and Dragons Logo, this should be avoided by restructuring the bar. We will create a new logo for each old one that fills all the space and becomes easier to the eye. 
+
+![img](https://i.imgur.com/ssOB0gu.png)
+
 
 | [Home](https://github.com/NOREADMEStudios/ProjectII/wiki "Home")                | [Audio Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible "Audio Bible")           | [Art Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Art-Bible "Art Bible")  |[General Analysis](https://github.com/NOREADMEStudios/ProjectII/wiki/General-analysis "General Analysis")
 | --- | --- | --- | --- |
