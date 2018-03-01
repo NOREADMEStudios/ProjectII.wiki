@@ -36,8 +36,8 @@ The game was developed by Capcom on June 22, 1996. Is the second of Capcom's two
 
 ## Plot And Narrative
 
-** “To all bold adventurers, past, present, and future... 
-In a world of mystery and magic. In a world of…” **
+**“To all bold adventurers, past, present, and future... 
+In a world of mystery and magic. In a world of…”**
 
 Shadows Over Mystara is the sequel of the game "Dungeons and Dragons: Tower of Doom" in which the characters beat the  Arch Lich Deimos in a final batle. 
 
