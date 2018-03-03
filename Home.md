@@ -45,6 +45,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 # Index
 
-| [General Analysis](https://github.com/NOREADMEStudios/ProjectII/wiki/General-analysis "General Analysis") | [Audio Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible "Audio Bible")| [Art Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Art-Bible "Art Bible")| [UI](https://github.com/NOREADMEStudios/ProjectII/wiki/User-Interface "User Interface")|
+| [General Analysis](https://github.com/NOREADMEStudios/ProjectII/wiki/General-analysis "General Analysis") | [Audio Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible "Audio Bible")| [Art Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Art-Bible "Art Bible")| [UI Document](https://github.com/NOREADMEStudios/ProjectII/wiki/User-Interface-Document")| [Game Design Document](https://github.com/NOREADMEStudios/ProjectII/wiki/Game-Design-Document")| [Tech Design Document](https://github.com/NOREADMEStudios/ProjectII/wiki/Tech-Design-Document")| [Production Plan](https://github.com/NOREADMEStudios/ProjectII/wiki/Production-Plan")| [QA Plan](https://github.com/NOREADMEStudios/ProjectII/wiki/QA-Plan")|
 | --- | --- |--- | --- |
 
