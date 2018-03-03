@@ -2,9 +2,9 @@
  <img src="https://scontent-mad1-1.cdninstagram.com/vp/c73bc3af9cf60cefc474b56a068ec779/5B282F4A/t51.2885-15/e35/27579950_371779163295180_5493950688473907200_n.jpg" width="420" width="320">
 <\p>
 
-# We will work on Dungeons and Dragons: Shadows over Mystara
+# Dungeons and Dragons: Shadows over Mystara
 
-This arcade game developed and realeased by Capcom in 1996. Combinines the side-scrolling gameplay of a beat 'em up with some aspects found in a role-playing game.
+We will work on this arcade game developed and realeased by Capcom in 1996. Combinines the side-scrolling gameplay of a beat 'em up with some aspects found in a role-playing game.
 
 <p align="center">
  <img src="https://i.imgur.com/ICuIzEM.jpg" width="520" width="520">
