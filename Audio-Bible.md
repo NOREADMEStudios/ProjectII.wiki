@@ -9,7 +9,7 @@ We got the music from the page fantasyanime.com where those can be downloaded as
 
 The audio effects were found in a video in YouTube, then downloaded using an online audio converter page, then each track was separated using Audacity into the resulting 140 tracks, renamed “Effect 0X”.
 
-The effects go from voices to sound effects like swords, hits and many more. The music soundtrack has an epic style and fit perfectly the game status. The effects were created by Moe.T, Hachi Bee andSatoshi Ise and produced by the Arcade Sound Team. 
+The effects go from voices to sound effects like swords, hits and many more. The music soundtrack has an epic style and fit perfectly the game status. The effects were created by Moe.T, Hachi Bee and Satoshi Ise and produced by the Arcade Sound Team. 
 
 The tracks are named as follows:
 
