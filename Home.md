@@ -42,8 +42,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
+|[**Next Page**](https://github.com/NOREADMEStudios/ProjectII/wiki/Art-Bible) 
+| --- |
 
-# Index
-
-| [General Analysis](https://github.com/NOREADMEStudios/ProjectII/wiki/General-analysis "General Analysis")           | [Audio Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible "Audio Bible")           | [Art Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Art-Bible "Art Bible")           | [UI Document](https://github.com/NOREADMEStudios/ProjectII/wiki/User-Interface-Document "User Interface Document")           | [Game Design Document](https://github.com/NOREADMEStudios/ProjectII/wiki/Game-Design-Document "Game Design Document")           |[Tech Design Document](https://github.com/NOREADMEStudios/ProjectII/wiki/Tech-Design-Document "Tech Design Document")           | [Production Plan](https://github.com/NOREADMEStudios/ProjectII/wiki/Production-Plan "Production Plan")           | [QA Plan](https://github.com/NOREADMEStudios/ProjectII/wiki/QA-Plan "QA Plan")           |
 
