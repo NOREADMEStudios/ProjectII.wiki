@@ -1,5 +1,3 @@
-Welcome to the ProjectII wiki!
-
 DESCRIURE EL JOC I TAL
 
 
