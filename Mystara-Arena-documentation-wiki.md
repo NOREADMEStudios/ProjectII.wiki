@@ -20,3 +20,4 @@ For more information about D&D:SoM, check the [General Analysis](https://github.
 <p align="center">
  <img src="https://i.imgur.com/rP1q2tP.jpg" width="520" width="520">
 <\p>
+
