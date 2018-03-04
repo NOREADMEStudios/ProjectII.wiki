@@ -9,7 +9,7 @@ The goal of the document is to streamline the development of the game, while kee
 
 
 **Technical Goals:**
-2D tile-based rendering with parallax layers\n
+2D tile-based rendering with parallax layers \n
 Sprite animations with dynamic collisions
 Dynamic interface
 Combo-based inputs & controls
