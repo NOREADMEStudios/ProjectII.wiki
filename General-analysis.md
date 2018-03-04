@@ -47,9 +47,6 @@ In this journey our heroes will have to fight against many enemies, take decisio
 
 There our heroes discover that Synn has a devil plan. She wants to awake The Fiend, a danerously powerful ancient creature. They have an intense fighting in which Synn is in a clear advantadge. The battle leads them into the cave of Rafael the Inmortal, there they go through a well which conducts into the infraworld where Synn has his fortress. The final battle of the game takes place in that mansion. Synn evolves into her final form, a huge red dragon. Synn makes it to awake the Fiend but she is beaten by our heroes. In the end, the militar planes of the Kingdom of Glantri manage to slain the Fiend.
 
-
-
-| [Home](https://github.com/NOREADMEStudios/ProjectII/wiki "Home")                | [Audio Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible "Audio Bible")           | [Art Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Art-Bible "Art Bible")  |[UI](https://github.com/NOREADMEStudios/ProjectII/wiki/User-Interface "User Interface")
-| --- | --- | --- | --- |
-
+|[**Previous Page**](https://github.com/NOREADMEStudios/ProjectII/wiki/Game-Design-Document) | [**Next Page**](https://github.com/NOREADMEStudios/ProjectII/wiki/Production-Plan) 
+| --- | --- |
 
