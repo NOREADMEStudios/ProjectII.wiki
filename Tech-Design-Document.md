@@ -29,9 +29,9 @@ Private member variables’ names will start with an underscore (‘_’)
 If a variable has a composite name, the type should be written before the specifier, ex: “animationRunning”.
 Global variables should be avoided except in exceptional cases.
 
-****Classes & Structs:****
+**Classes & Structs:**
 Module classes will be named in lowercase except for first letter in upper case.
-Will be declared in their own header file (“Class.h”) if they are used by other classes or functions outside of their declaration file.
+Will be declared in their own header file (“*Class.h*”) if they are used by other classes or functions outside of their declaration file.
 Member functions will need to be implemented in a separate source file (“Class.cpp”) which should have their header file included at the top.
 
 
