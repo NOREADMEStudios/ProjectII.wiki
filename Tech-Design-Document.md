@@ -4,15 +4,13 @@
 
 **Introduction:**
 
-***
 Mystara Arena is a multiplayer side scroller beat-em-up in a 2.5D perspective with PvP and PvE modes. The player can choose between a series of characters to either face other players in local multiplayer or play along their side facing waves of enemies.
 The goal of the document is to streamline the development of the game, while keeping the nuances and detail on the procedures as much as possible.
 
-
+***
 
 **Technical Goals:**
 
-***
 * 2D tile-based rendering with parallax layers
 * Sprite animations with dynamic collisions
 * Dynamic interface
@@ -22,7 +20,7 @@ The goal of the document is to streamline the development of the game, while kee
 * Multiplayer controls
 * Responsive combat
 
-
+***
 
 **Code style:**
 Variables:
@@ -33,11 +31,11 @@ Private member variables’ names will start with an underscore (‘_’)
 If a variable has a composite name, the type should be written before the specifier, ex: “animationRunning”.
 Global variables should be avoided except in exceptional cases.
 
+
 **Classes & Structs:**
 Module classes will be named in lowercase except for first letter in upper case.
 Will be declared in their own header file (“*Class.h*”) if they are used by other classes or functions outside of their declaration file.
 Member functions will need to be implemented in a separate source file (“Class.cpp”) which should have their header file included at the top.
-
 
 
 Function declaration:
