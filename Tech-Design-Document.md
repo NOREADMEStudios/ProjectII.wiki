@@ -2,27 +2,27 @@
 [Download the effects](https://drive.google.com/open?id=1nJF_51nu72gfRID6fz-NPchLljVqrX2S "Effects")
 | --- | --- |
 
-**Introduction:**
->
-> Mystara Arena is a multiplayer side scroller beat-em-up in a 2.5D perspective with PvP and PvE modes. The player can choose between a series of characters to either face other players in local multiplayer or play along their side facing waves of enemies.
+#**Introduction:**
+
+Mystara Arena is a multiplayer side scroller beat-em-up in a 2.5D perspective with PvP and PvE modes. The player can choose between a series of characters to either face other players in local multiplayer or play along their side facing waves of enemies.
 The goal of the document is to streamline the development of the game, while keeping the nuances and detail on the procedures as much as possible.
 
 ***
 
-**Technical Goals:**
+#**Technical Goals:**
 
-> * 2D tile-based rendering with parallax layers
-> * Sprite animations with dynamic collisions
-> * Dynamic interface
-> * Combo-based inputs & controls
-> * Collision system accounting for 2.5D depth
-> * Inventory and items
-> * Multiplayer controls
-> * Responsive combat
+* 2D tile-based rendering with parallax layers
+* Sprite animations with dynamic collisions
+* Dynamic interface
+* Combo-based inputs & controls
+* Collision system accounting for 2.5D depth
+* Inventory and items
+* Multiplayer controls
+* Responsive combat
 
 ***
 
-**Code style:**
+#**Code style:**
 Variables:
 The names will have to represent what they are in the fewer words possible, always priming understandment above length.
 Class variables will be declared in their own header file.
@@ -32,13 +32,13 @@ If a variable has a composite name, the type should be written before the specif
 Global variables should be avoided except in exceptional cases.
 
 
-**Classes & Structs:**
+#**Classes & Structs:**
 Module classes will be named in lowercase except for first letter in upper case.
 Will be declared in their own header file (“*Class.h*”) if they are used by other classes or functions outside of their declaration file.
 Member functions will need to be implemented in a separate source file (“Class.cpp”) which should have their header file included at the top.
 
 
-Function declaration:
+##**Function declaration:**
 Functions’ names will always start in uppercase and use “Camel case” notation (“FunctionName()”).
 Function parameters should be named following similar criteria to regular variable names.
 Function parameters should be declared in an order that allows default value parameters to be present, this means that parameters more akin to be left in their default value should be declared last.
