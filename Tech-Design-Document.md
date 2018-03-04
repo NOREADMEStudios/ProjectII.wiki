@@ -3,20 +3,20 @@
 | --- | --- |
 
 **Introduction:**
-The game is a multiplayer side scroller beat-em-up with PvP and PvE modes. The player can choose between a series of characters to either face other players in local multiplayer or play along their side facing waves of enemies.
+Mystara Arena is a multiplayer side scroller beat-em-up in a 2.5D perspective with PvP and PvE modes. The player can choose between a series of characters to either face other players in local multiplayer or play along their side facing waves of enemies.
 The goal of the document is to streamline the development of the game, while keeping the nuances and detail on the procedures as much as possible.
 
 
 
 **Technical Goals:**
-2D tile-based rendering with parallax layers
-Sprite animations with dynamic collisions
-Dynamic interface
-Combo-based inputs & controls
-Collision system accounting for 2.5D depth
-Inventory and items
-Multiplayer controls
-Responsive combat
+*2D tile-based rendering with parallax layers
+*Sprite animations with dynamic collisions
+*Dynamic interface
+*Combo-based inputs & controls
+*Collision system accounting for 2.5D depth
+*Inventory and items
+*Multiplayer controls
+*Responsive combat
 
 
 
