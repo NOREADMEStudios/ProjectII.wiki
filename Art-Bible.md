@@ -30,5 +30,6 @@ This image bellow shows the bottom bar, in which there are those logos which mus
 
 ![img](https://i.imgur.com/ssOB0gu.png)
 
-| [General Analysis](https://github.com/NOREADMEStudios/ProjectII/wiki/General-analysis "General Analysis")        | [Home](https://github.com/NOREADMEStudios/ProjectII/wiki "Home")           | [Audio Bible](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible "Audio Bible")  |[UI](https://github.com/NOREADMEStudios/ProjectII/wiki/User-Interface "User Interface")
-| --- | --- | --- | --- |
+|[**Home**](https://github.com/NOREADMEStudios/ProjectII/wiki) | [**Next Page**](https://github.com/NOREADMEStudios/ProjectII/wiki/Audio-Bible) 
+| --- | --- |
+
